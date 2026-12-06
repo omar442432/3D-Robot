@@ -1,0 +1,39 @@
+body {
+    margin: 0;
+    padding: 12px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+    background: #f1f3f8;
+}
+
+canvas {
+    width: 100%;
+    max-width: 760px;
+    background: #0e1320;
+    border-radius: 12px;
+    touch-action: none;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+    max-width: 760px;
+    margin: 10px auto;
+}
+
+@media (min-width: 640px) {
+    .buttons { grid-template-columns: repeat(4, 1fr); }
+}
+
+button {
+    padding: 10px 4px;
+    font-size: 14px;
+    border: 1px solid #c5cbd8;
+    border-radius: 8px;
+    background: white;
+}
+
+button:active { background: #2f6fed; color: white; }
+
+.main { font-weight: bold; border-color: #2f6fed; }
